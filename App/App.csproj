@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+    <Compile Remove="Class1.cs" />
+    <Compile Remove="Interfaces /IAppDbContext.cs" />
+    <Compile Remove="DTOs/TypeEnum.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="9.0.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="9.0.0" />
+    <PackageReference Include="Mapster" Version="9.0.0" />
+    <PackageReference Include="Mapster.DependencyInjection" Version="9.0.0" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
